@@ -1,0 +1,3 @@
+IDSL.CSA can perform Data-Independent Acquisition (DIA) analysis on detected <sup>12</sup>C peaks from IDSL.IPA peaklists. In this approach, fragmentation patterns are detected from raw spectra at the apex of the chromatographic peaks using mathematical correlation of chromatograms of fragmentation peaks. Chromatograms are smoothed using the loess function followed by cubic spline smoothing to increase number of points and reduce jaggedness of peaks. Next, the Pearson’s correlation coefficients of chromatograms of fragmentation peaks are calculated on the top percentage of the peak height to minimize peak tailing and fronting effects on the peak correlations.
+
+
