@@ -1,5 +1,5 @@
 ## CSA *.msp* generation
-Composite Spectra Analysis (CSA) was designed to group correlating <sup>12</sup>C peaks from IDSL.IPA peaklists. There are two approaches represented by *CSA0011* to detect co-occurring fragmentation peaks.
+Composite Spectra Analysis (CSA) was designed to group correlating <sup>12</sup>C peaks from IDSL.IPA peaklists. There are two approaches represented by *CSA0012* to detect co-occurring fragmentation peaks.
 
 1) The first approach attempts to group peaks solely by ***peakList*** information
 
