@@ -17,7 +17,7 @@ MS1-only chromatogram deconvolution for Pyridoxine in the [MSV000090242](https:/
 **Annotation:**
 <img src='https://github.com/idslme/IDSL.CSA/blob/main/CSA_educational_files/CSA/1_ID_777230.png?raw=true' width="900px"/>
 
-This compound was also annotated using MS2 [SWATH-MS data](https://github.com/idslme/IDSL.CSA/wiki/DIA-analysis-by-IDSL.CSA#swath-ms-dia) at higher voltages.
+This compound was also annotated using MS2 [SWATH-MS data](https://github.com/idslme/IDSL.CSA/wiki/DIA-analysis-by-IDSL.CSA#swath-ms-dia) at a higher voltage.
 
 ## CSA aggregation on the aligned table
 
