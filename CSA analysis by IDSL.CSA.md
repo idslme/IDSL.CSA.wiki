@@ -13,7 +13,6 @@ The IDSL.CSA software utilizes a novel approach of grouping individual Composite
 
 
 ### The most abundant CSA spectra method
-IDSL.CSA can isolate the most abundnat CSA spectra with similar Tanimato coefficients
 
 Ex:  Most abundant CSA spectra for Glutathione (oxidized) on the aligned table was isolated from one sample from [ST002263](https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002263) study.
 
@@ -21,7 +20,6 @@ Ex:  Most abundant CSA spectra for Glutathione (oxidized) on the aligned table w
 
 
 ### Integrated CSA spectra method
-IDSL.CSA can integarte similar spectra using Tanimato coefficients
 
 Ex: Aligned integarted CSA spectra for Glutathione (oxidized) from [ST002263](https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002263) study.
 
