@@ -5,13 +5,13 @@ The DIA chromatogram deconvolution approach built-in IDSL.CSA is able to automat
 ## SWATH-MS DIA
 Chromatogram deconvolution for Tryptophan in a the [MSV000090242](https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?task=b7a30f9902374854bc2a6d8d4cde9493) study
 
-<img src='https://github.com/idslme/IDSL.CSA/blob/main/CSA_educational_files/DIA/985_MS1_205.09729_RT_6.084.png?raw=true' width="600px" align="right" />
+<img src='https://github.com/idslme/IDSL.CSA/blob/main/CSA_educational_files/DIA/985_MS1_205.09729_RT_6.084.png?raw=true' width="900px"/>
 
-<img src='https://github.com/idslme/IDSL.CSA/blob/main/CSA_educational_files/DIA/1_ID_1163693.png?raw=true' width="600px" align="right" />
+<img src='https://github.com/idslme/IDSL.CSA/blob/main/CSA_educational_files/DIA/1_ID_1163693.png?raw=true' width="900px"/>
 
 ## AIF DIA
 Chromatogram deconvolution for Rutin in a the [MSV000087782](https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?task=231dc7d5e5e546c485466f0983b30146) study
 
-<img src='https://github.com/idslme/IDSL.CSA/blob/main/CSA_educational_files/DIA/869_MS1_609.14576_RT_9.551.png?raw=true' width="600px" align="right" />
+<img src='https://github.com/idslme/IDSL.CSA/blob/main/CSA_educational_files/DIA/869_MS1_609.14576_RT_9.551.png?raw=true' width="900px"/>
 
-<img src='https://github.com/idslme/IDSL.CSA/blob/main/CSA_educational_files/DIA/1_ID_357033.png?raw=true' width="600px" align="right" />
+<img src='https://github.com/idslme/IDSL.CSA/blob/main/CSA_educational_files/DIA/1_ID_357033.png?raw=true' width="900px"/>
