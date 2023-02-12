@@ -6,7 +6,16 @@ Composite Spectra Analysis (CSA) was devised as an analytical methodology for th
 
 2) The ***alignedTable*** approach groups related IDSL.IPA peaks based on their previously established correlation on the aligned peak height table prior to inter-sample corrolation analyses. This appraoch is particularly advantageous when the samples being analyzed are complex, and strong co-elution of MS1 ions is present to eliminate randomly co-occurring ions that are present in only a limited number of samples.
 
-It should be noted that the CSA analysis approach is not able to determine precursor values, and the exported MSP fragmentation spectra do not contain *PrecursorMZ* entries. Therefore, we precursor matching option should be ignored to annotate the MSP files generated from the CSA analysis.
+**Note:** It should be noted that the CSA analysis approach is not able to determine precursor values, and the exported MSP fragmentation spectra do not contain *PrecursorMZ* entries. Therefore, precursor matching option should be ignored to annotate the MSP files generated from the CSA analysis.
+
+### Example
+MS1-only chromatogram deconvolution for Pyridoxine in the [MSV000090242](https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?task=b7a30f9902374854bc2a6d8d4cde9493) study using the CSA approach.
+
+**Aligned EICs:**
+<img src='https://github.com/idslme/IDSL.CSA/blob/main/CSA_educational_files/CSA/CSApeakGrouping_ID_125_RT_1.968.png?raw=true' width="900px"/>
+
+**Annotation:**
+<img src='https://github.com/idslme/IDSL.CSA/blob/main/CSA_educational_files/CSA/1_ID_777230.png?raw=true' width="900px"/>
 
 ## CSA aggregation on the aligned table
 

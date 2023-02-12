@@ -6,7 +6,7 @@ This DIA chromatogram deconvolution approach is also capable of automatically de
 MS2 SWATH-MS scan usually are distibuted across many scans in compare to the MS1 scans; therefore, we suggest using higher smoothing windows for MS2 scans. For example, if smoothing window for MS1 was set at 25 MS1 scans, the smoothing window for MS2 scans can be set at 500 MS2 scans.
 
 
-Ex: Chromatogram deconvolution for Tryptophan in a the [MSV000090242](https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?task=b7a30f9902374854bc2a6d8d4cde9493) study
+Ex: Chromatogram deconvolution for Tryptophan in the [MSV000090242](https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?task=b7a30f9902374854bc2a6d8d4cde9493) study
 
 <img src='https://github.com/idslme/IDSL.CSA/blob/main/CSA_educational_files/DIA/985_MS1_205.09729_RT_6.084.png?raw=true' width="900px"/>
 
@@ -15,7 +15,7 @@ Ex: Chromatogram deconvolution for Tryptophan in a the [MSV000090242](https://ma
 **Hint:** The spectral entropy (**S**) values are different between IDSL.CSA/DIA peak deconvolution and IDSL.FSA peak annotation because a 1% noise removal was applied in the spectra annotation step.
 
 ## AIF DIA
-Ex: Chromatogram deconvolution for Rutin in a the [MSV000087782](https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?task=231dc7d5e5e546c485466f0983b30146) study
+Ex: Chromatogram deconvolution for Rutin in the [MSV000087782](https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?task=231dc7d5e5e546c485466f0983b30146) study
 
 <img src='https://github.com/idslme/IDSL.CSA/blob/main/CSA_educational_files/DIA/869_MS1_609.14576_RT_9.551.png?raw=true' width="900px"/>
 
