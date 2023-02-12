@@ -2,9 +2,9 @@
 
 Composite Spectra Analysis (CSA) was devised as an analytical methodology for the aggregation of correlating MS1-only peaks extracted from [IDSL.IPA](https://github.com/idslme/IDSL.IPA) peaklists. The objective of the CSA workflow is to streamline the examination of extensive mass spectrometry data through the grouping of related MS1-only peaks into a composite spectra. This approach facilitates the identification and interpretation of the biological information inherent presented by peaks only in MS1 level, and offers a more efficient and coherent means of analyzing complex mass spectrometry datasets. There are two approaches represented by **CSA0012** in the `CSA` tab of the [IDSL.CSA parameter spreadsheet](https://raw.githubusercontent.com/idslme/IDSL.CSA/main/CSA_parameters.xlsx) to detect co-occurring fragmentation peaks.
 
-1) The ***peakList*** approach is based solely utilizes the inter-sample correlation among IDSL.IPA peaks to provide a straightforward method. This approach is generally beneficial when the aligned table information is not available.
+1) The ***peakList*** approach is based on solely utilizing the inter-sample correlation among IDSL.IPA peaks to provide a straightforward method to analyze individual samples. This approach is generally beneficial when the aligned table information is not available.
 
-2) The ***alignedTable*** approach groups related IDSL.IPA peaks based on their previously established correlation on the aligned peak height table. This appraoch is particularly advantageous when the samples being analyzed are complex, and strong co-elution of MS1 ions is present to eliminate randomly occurring ions that are present in only a limited number of samples.
+2) The ***alignedTable*** approach groups related IDSL.IPA peaks based on their previously established correlation on the aligned peak height table. This appraoch is particularly advantageous when the samples being analyzed are complex, and strong co-elution of MS1 ions is present to eliminate randomly co-occurring ions that are present in only a limited number of samples.
 
 
 ## CSA aggregation on the aligned table
