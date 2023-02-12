@@ -21,7 +21,7 @@ Two points about this examples:
 
 1) In few instances, the intensity of the aligned EICs may not be equivalent to the intensity of ions during the annotation step. This is due to two factors: Firstly, the LOESS smoothing process applied to the EICs can result in a reduction of overall peak heights. Secondly, during the MSP exportation for annotation, the raw intensity of the chromatogram is used for the summation which may differ from the intensity of the aligned EICs in some cases.
 
-2) This compound was also annotated using MS2 [SWATH-MS data](https://github.com/idslme/IDSL.CSA/wiki/DIA-analysis-by-IDSL.CSA#swath-ms-dia) at a higher voltage.
+2) This compound was also annotated using MS2 [SWATH-MS data](https://github.com/idslme/IDSL.CSA/wiki/DIA-analysis-by-IDSL.CSA#swath-ms-dia) at a higher collision energy, demonstrating the utility of lower collision energy libraries in the CSA annotation process.
 
 ## CSA aggregation on the aligned table
 
