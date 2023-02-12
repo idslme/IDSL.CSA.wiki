@@ -11,6 +11,6 @@ Ex: Aligned integarted CSA spectra for Glutathione (oxidized) from [ST002263](ht
 ## The most abundant CSA spectra method
 IDSL.CSA can isolate the most abundnat CSA spectra with similar Tanimato coefficients
 
-Ex:  Most abundant CSA spectra for Glutathione (oxidized) on the aligned table from [ST002263](https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002263) study.
+Ex:  Most abundant CSA spectra for Glutathione (oxidized) on the aligned table was isolated from one sample from [ST002263](https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002263) study.
 
 <img src='https://github.com/idslme/IDSL.CSA/blob/main/CSA_educational_files/CSA/Aligned_MAAS_CSA_37_Glutathione%20(oxidized).png' width="650px" align="center" />
