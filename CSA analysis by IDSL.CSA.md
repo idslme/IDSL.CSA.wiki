@@ -4,8 +4,9 @@ Composite Spectra Analysis (CSA) was devised as an analytical methodology for th
 
 1) The ***peakList*** approach is based on solely utilizing the inter-sample correlation among IDSL.IPA peaks to provide a straightforward method to analyze individual samples. This approach is generally beneficial when the aligned table information is not available.
 
-2) The ***alignedTable*** approach groups related IDSL.IPA peaks based on their previously established correlation on the aligned peak height table. This appraoch is particularly advantageous when the samples being analyzed are complex, and strong co-elution of MS1 ions is present to eliminate randomly co-occurring ions that are present in only a limited number of samples.
+2) The ***alignedTable*** approach groups related IDSL.IPA peaks based on their previously established correlation on the aligned peak height table prior to inter-sample corrolation analyses. This appraoch is particularly advantageous when the samples being analyzed are complex, and strong co-elution of MS1 ions is present to eliminate randomly co-occurring ions that are present in only a limited number of samples.
 
+It should be noted that the CSA analysis approach is not able to determine precursor values, and the exported MSP fragmentation spectra do not contain *PrecursorMZ* entries. Therefore, we precursor matching option should be ignored to annotate the MSP files generated from the CSA analysis.
 
 ## CSA aggregation on the aligned table
 
