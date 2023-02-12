@@ -19,7 +19,7 @@ MS1-only chromatogram deconvolution for Pyridoxine in the [MSV000090242](https:/
 
 Three points about this examples:
 
-1) In few instances, the intensity of the aligned EICs may not be equivalent to the intensity of ions during the annotation step. This is due to two factors: Firstly, the LOESS smoothing process applied to the EICs can result in a reduction of overall peak heights. Secondly, during the MSP exportation for annotation, the cumulated raw intensity of the chromatogram is used which may differ from the intensity of the aligned EICs in some cases.
+1) In few instances, the intensity of the aligned EICs may not be equivalent to the intensity of ions during the annotation step. This is due to two factors: Firstly, the LOESS smoothing process applied to the EICs can result in a reduction of overall peak heights. Secondly, during the MSP exportation for annotation, the cumulated raw intensity of the chromatogram is used which is not proportionate to the intensity of the aligned EICs in some cases.
 
 2) The precursor value was not utilized in the annotation process despite the availability in the reference library highlighting the strength of the CSA annotation workflow which does not rely on the precursor value matching.
 
