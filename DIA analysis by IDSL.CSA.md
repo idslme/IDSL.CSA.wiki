@@ -3,7 +3,7 @@ The Data-Independent Acquisition (DIA) peak processing approach presented in the
 This DIA chromatogram deconvolution approach is also capable of automatically detecting Sequential Window Acquisition of All Theoretical fragment ion spectra (**SWATH-MS**) DIA data types through the utilization of **offset** information present in the metadata of mass spectrometry files. In the absence of **offset** information, the IDSL.CSA DIA defaults to the All-Ion Fragmentation (**AIF**) data analysis mode.
 
 ## SWATH-MS DIA
-In SWATH-MS analyses, the **offset** range refers to the range of precursor ions selected for fragmentation in given MS2 SWATH-MS scans; therefore, multiple precursor ions may be included in a single MS2 SWATH-MS scan. Since only MS2 SWATH-MS scans with the same **offset** range are used for creating chromatograms, these MS2 SWATH-MS scans are distributed across many scans compared to MS1 scans of a chromatographic peak. Thus, to improve the quality of MS2 SWATH-MS chromatographic peaks, it is recommended to use higher MS2 smoothing windows. For example, when the smoothing window for MS1 was set to 25 MS1 scans, the smoothing window for MS2 scans should be set to 500 MS2 SWATH-MS scans.
+In Sequential Window Acquisition of All Theoretical fragment ion spectra (**SWATH-MS**) analyses, the **offset** range refers to the range of precursor ions selected for fragmentation in given MS2 SWATH-MS scans; therefore, multiple precursor ions may be included in a single MS2 SWATH-MS scan. Since only MS2 SWATH-MS scans with the same **offset** range are used for creating chromatograms, these MS2 SWATH-MS scans are distributed across many scans compared to MS1 scans of a chromatographic peak. Thus, to improve the quality of MS2 SWATH-MS chromatographic peaks, it is recommended to use higher MS2 smoothing windows. For example, when the smoothing window for MS1 was set to 25 MS1 scans, the smoothing window for MS2 scans should be set to 500 MS2 SWATH-MS scans.
 
 
 Example 1: Chromatogram deconvolution for Pyridoxine in the [MSV000090242](https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?task=b7a30f9902374854bc2a6d8d4cde9493) study
@@ -23,7 +23,7 @@ Example 2: Chromatogram deconvolution for Tryptophan in the [MSV000090242](https
 **Hint:** The spectral entropy (**S**) values are different between IDSL.CSA/DIA peak deconvolution and IDSL.FSA peak annotation because a 1% noise removal was applied in the spectra annotation step.
 
 ## AIF DIA
-AIF DIA was developed to simultaneously fragmentize all ions in the ion source of the mass spectrometry instruments without prior selection of precursor ions to provide an unbiased and comprehensive view of the sample. However, IDSL.CSA/DIA can consider MS1 peaks as precursor ions for the AIF DIA fragmentation spectra when the detected MS2 chromatographic peaks correlate with the MS1 chromagraphic peak.
+The All-Ion Fragmentation (**AIF**) analysis was developed to simultaneously fragmentize all ions in the ion source of the mass spectrometry instruments without prior selection of precursor ions to provide an unbiased and comprehensive view of the sample. However, IDSL.CSA/DIA can consider MS1 peaks as precursor ions for the AIF DIA fragmentation spectra when the detected MS2 chromatographic peaks correlate with the MS1 chromagraphic peak.
 
 Example 1: Chromatogram deconvolution for Rutin in the [MSV000087782](https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?task=231dc7d5e5e546c485466f0983b30146) study
 
