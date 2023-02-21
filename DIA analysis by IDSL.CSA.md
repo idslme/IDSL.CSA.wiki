@@ -23,7 +23,8 @@ Example 2: Chromatogram deconvolution for Tryptophan in the [MSV000090242](https
 **Hint:** The spectral entropy (**S**) values are different between IDSL.CSA/DIA peak deconvolution and IDSL.FSA peak annotation because a 1% noise removal was applied in the spectra annotation step.
 
 ## AIF DIA
-The All-Ion Fragmentation (**AIF**) analysis was developed to simultaneously fragmentize all ions in the ion source of the mass spectrometry instruments without prior selection of precursor ions to provide an unbiased and comprehensive view of the sample. However, IDSL.CSA/DIA can consider MS1 peaks as precursor ions for the AIF DIA fragmentation spectra when the detected MS2 chromatographic peaks correlate with the MS1 chromagraphic peak.
+In All-Ion Fragmentation (AIF) analysis, all ions in the ion source of the mass spectrometry instruments are simultaneously fragmented, providing an unbiased and comprehensive view of the sample without the prior selection of precursor ions. However, the lack of precursor ion selection also limits the ability to accurately and efficiently search the reference libraries. To overcome this limitation with AIF DIA analysis, IDSL.CSA/DIA has been designed to establish connections between MS1 peaks of "intact" ions and MS2 peaks of fragmented ions, through mathematical correlations between the chromatography of MS1 and MS2 peaks. In essence, the IDSL.CSA/DIA workflow identifies instances where the chromatographic peaks of MS2 ions correlate with those of the MS1 ions, allowing for the corresponding MS1 peaks to be considered as precursor ions for the AIF DIA fragmentation spectra.
+
 
 Example 1: Chromatogram deconvolution for Rutin in the [MSV000087782](https://massive.ucsd.edu/ProteoSAFe/dataset.jsp?task=231dc7d5e5e546c485466f0983b30146) study
 
