@@ -1,7 +1,7 @@
-IDSL.CSA can aggregate similar spectra in individual folders for targeted and untargeted workflows.
+IDSL.CSA can aggregate similar spectra for targeted and untargeted workflows and then plot in individual folders.
 
 ## Targeted method
-IDSL.CSA can aggregate similar spectra in a targeted workflow by ***name***
+IDSL.CSA can aggregate similar spectra in a targeted workflow by ***name*** or any other meta-variables
 
 Ex: Two spectra variants for 2-Hydroxyisobutyric acid from [ST002263](https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002263) study.
 

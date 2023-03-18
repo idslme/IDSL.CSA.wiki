@@ -4,7 +4,7 @@ Composite Spectra Analysis (CSA) was devised as an analytical methodology for th
 
 1) The ***peakList*** approach is based on solely utilizing the inter-sample correlation among IDSL.IPA peaks to provide a straightforward method to analyze individual samples. This approach is generally beneficial when the aligned table information is not available.
 
-2) The ***alignedTable*** approach groups related IDSL.IPA peaks based on their established correlation on the aligned peak height table prior to inter-sample corrolation analyses. This appraoch is particularly advantageous to eliminate randomly co-occurring ions that are present in only a limited number of samples when the strong co-elution of MS1 ions is present and samples being analyzed are complex.
+2) The ***alignedTable*** approach groups related IDSL.IPA peaks based on their established correlation on the aligned peak height table prior to inter-sample corrolation analyses. This appraoch is particularly advantageous to eliminate randomly co-occurring ions that are present in only a limited number of samples when the strong co-elution of MS1 ions is present and samples are complex.
 
 It is important to note that the CSA analysis is not able to determine precursor values, and the exported MSP fragmentation spectra do not contain *PrecursorMZ* entries. Therefore, precursor matching option should be ignored to annotate the MSP files generated from the CSA analysis.
 
@@ -19,7 +19,7 @@ MS1-only chromatogram deconvolution for Pyridoxine in the [MSV000090242](https:/
 
 Three points about this example:
 
-1) In few instances, the intensity of the aligned EIC fgiures may not be proportionate to the intensity of ions during the annotation step due to two factors. Firstly, the LOESS smoothing process applied to the EICs can result in a reduction of overall peak heights. Secondly, during the MSP exportation for annotation, the cumulated raw intensity of the chromatogram is used which may not proportionate to the intensity of the aligned EICs.
+1) In few instances, the intensity of the aligned EIC fgiures may not be proportionate to the intensity of ions during the annotation step due to two factors. Firstly, the LOESS smoothing process applied to the EICs can result in a reduction of overall peak heights. Secondly, during the MSP exportation for annotation, the cumulated raw intensity of the chromatogram is used which may not proportionate to the intensity of the aligned smoothed EICs.
 
 2) Due to design of the CSA workflow, the precursor value was not utilized in the annotation process despite the availability in the reference library highlighting the strength of the [IDSL.FSA](https://github.com/idslme/IDSL.FSA) annotation workflow which allows optional precursor match.
 
@@ -34,11 +34,11 @@ The IDSL.CSA software utilizes a novel approach of grouping individual Composite
 
 Example:  Most abundant CSA spectra for Glutathione (oxidized) on the aligned table was isolated from one sample from [ST002263](https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002263) study.
 
-<img src='https://github.com/idslme/IDSL.CSA/blob/main/CSA_educational_files/CSA/Aligned_MAAS_CSA_37_Glutathione%20(oxidized).png' width="650px" align="center" />
+<img src='https://github.com/idslme/IDSL.CSA/blob/main/CSA_educational_files/CSA/Aligned_MAAS_CSA_37_Glutathione%20(oxidized).png' width="700px" align="center" />
 
 
 ### Integrated CSA spectra method
 
 Example: Aligned integarted CSA spectra for Glutathione (oxidized) from [ST002263](https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST002263) study.
 
-<img src='https://github.com/idslme/IDSL.CSA/blob/main/CSA_educational_files/CSA/Aligned_IAS_CSA_55_Glutathione%20(oxidized).png' width="650px" align="center" />
+<img src='https://github.com/idslme/IDSL.CSA/blob/main/CSA_educational_files/CSA/Aligned_IAS_CSA_55_Glutathione%20(oxidized).png' width="700px" align="center" />
